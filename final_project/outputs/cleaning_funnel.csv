@@ -1,0 +1,6 @@
+step,rows,races
+Raw data,1626811,121938
+After removing steeplechases,1572791,117114
+After removing scratched/excluded horses,1566522,117114
+After removing races with invalid odds,1566522,117114
+After removing missing/conflicting winner races,1566500,117112

@@ -1,0 +1,12 @@
+item,value
+Raw rows,1626811
+Raw races,121938
+Raw start date,1986-01-05
+Raw end date,2021-07-31
+Clean rows,1566500
+Clean races,117112
+Distinct horse keys,151523
+Win rate per runner,0.07485541015001596
+Median sum of inverse odds,1.264525724241813
+Dead-heat races,149
+Clean-table memory (MiB),617.2710952758789

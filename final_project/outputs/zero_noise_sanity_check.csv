@@ -1,0 +1,5 @@
+metric,main_value,zero_noise_value,matches
+log_loss_model,0.20221456947634403,0.20221456947634403,True
+n_bets,3498.0,3498.0,True
+expected_roi,0.1906796704467475,0.1906796704467475,True
+actual_roi,-0.1887935963407662,-0.1887935963407662,True
